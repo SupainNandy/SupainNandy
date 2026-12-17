@@ -1,5 +1,5 @@
 <div align="center">
-
+ 
   <!-- Animated Typing SVG -->
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Full-Stack+Developer+(MERN)+%40+Riz+Software+Consultancy;Building+Scalable+%26+Modern+Web+Applications;Exploring+Redis%2C+Docker%2C+Microservices+%26+AI+Agents;Learning+New+Tech+by+Shipping+Real-World+Projects" alt="Typing SVG" />
