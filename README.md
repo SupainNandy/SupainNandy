@@ -1,4 +1,5 @@
-<div align="center">
+<div align="center">   
+    
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Supain%20Nandy&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%7C%20MERN%20%2B%20GenAI&descAlignY=58" width="100%" alt="Supain Nandy, Full-Stack Developer"/>
 
