@@ -11,7 +11,7 @@
 
 </div>
 
-## 👨‍💻 About Me
+## 👨‍💻 About Me      
 
 - 💼 Full-Stack Developer (MERN) at **Riz Software Consultancy**, Kolkata
 - 🎓 MCA, MAKAUT (West Bengal)
