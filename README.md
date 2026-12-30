@@ -13,7 +13,7 @@
      
 ## 👨‍💻 About Me      
 
-- 💼 Full-Stack Developer (MERN) at **Riz Software Consultancy**, Kolkata
+- 💼 Full-Stack Developer (MERN) at **Riz Software Consultancy**, Kolkata   
 - 🎓 MCA, MAKAUT (West Bengal)
 - ⚙️ I enjoy backend engineering, system design and scalable architecture
 - 🤖 Now learning **Python, FastAPI, RAG, LangChain and Generative AI**
