@@ -10,7 +10,7 @@
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:supainnandy1234@gmail.com)
 
 </div>   
-         
+             
 ## 👨‍💻 About Me        
  
 - 💼 Full-Stack Developer (MERN) at **Riz Software Consultancy**, Kolkata   
